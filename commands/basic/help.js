@@ -17,7 +17,6 @@ const {
     buildCard,
     cards,
     btn,
-    linkBtn,
     closeBtn,
     paginationRow,
     createSessionManager,
@@ -286,8 +285,6 @@ function tabsRow(active) {
 function buildSubNavigationRow(backId) {
     return new ActionRowBuilder().addComponents(
         btn(lang.help.nav.back, backId, 'back', ButtonStyle.Secondary),
-        linkBtn(lang.help.nav.support, 'support', 'https://discord.gg/xQF9f9yUEM'),
-        linkBtn(lang.help.nav.docs, 'help', 'https://www.fluenosity.com/allinone'),
         closeBtn('help', lang.help.nav.close)
     );
 }
@@ -486,9 +483,6 @@ function buildOverview(client, inventory) {
             tabsRow('overview'),
             allCategorySelect(inventory),
             new ActionRowBuilder().addComponents(
-                linkBtn(lang.help.nav.support, 'support', 'https://discord.gg/xQF9f9yUEM'),
-                linkBtn(lang.help.nav.github, 'github', 'https://github.com/PonnalaShiva'),
-                linkBtn(lang.help.nav.docs, 'help', 'https://www.fluenosity.com/allinone'),
                 closeBtn('help', lang.help.nav.close)
             ),
         ].filter(Boolean),
